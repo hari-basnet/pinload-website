@@ -1,0 +1,17 @@
+# Pinload
+
+> Pinload is a gym weight tracker for iPhone and Android. Lifters set a goal for every machine, log lifts in seconds and see progress as a stack of weight plates. It works offline and syncs when back online.
+
+Pinload is free to download. An optional Pro upgrade is sold as a monthly or yearly subscription (the yearly plan has a 7-day free trial) or a one-time lifetime purchase; current prices are shown in the App Store and Google Play. The app is dark only and comes in English and Finnish. Launch: 13 January 2027.
+
+## Pages
+
+- [Home](https://hari-basnet.github.io/pinload-website/): overview, features and frequently asked questions
+- [Support](https://hari-basnet.github.io/pinload-website/support.html): contact form and answers to common questions
+- [Privacy policy](https://hari-basnet.github.io/pinload-website/privacy-policy.html): what data is collected, why, and how to exercise your rights
+- [Terms and conditions](https://hari-basnet.github.io/pinload-website/terms-and-conditions.html)
+- [Delete your account](https://hari-basnet.github.io/pinload-website/delete-account.html): how to delete your account and data
+
+## Contact
+
+managerliteapp@gmail.com. The controller of personal data is Pinload, Finland.
