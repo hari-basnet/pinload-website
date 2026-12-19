@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pinloadpro.app",
+      "sha256_cert_fingerprints": [
+        "C2:A1:AC:C8:25:36:77:C7:1D:31:FB:2B:42:9D:18:1D:52:60:8D:D5:43:6B:6D:60:CE:70:DC:6D:8F:B3:CC:7A"
+      ]
+    }
+  }
+]

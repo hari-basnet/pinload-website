@@ -6,11 +6,11 @@ Pinload is free to download. An optional Pro upgrade is sold as a monthly or yea
 
 ## Pages
 
-- [Home](https://hari-basnet.github.io/pinload-website/): overview, features and frequently asked questions
-- [Support](https://hari-basnet.github.io/pinload-website/support.html): contact form and answers to common questions
-- [Privacy policy](https://hari-basnet.github.io/pinload-website/privacy-policy.html): what data is collected, why, and how to exercise your rights
-- [Terms and conditions](https://hari-basnet.github.io/pinload-website/terms-and-conditions.html)
-- [Delete your account](https://hari-basnet.github.io/pinload-website/delete-account.html): how to delete your account and data
+- [Home](https://pinloadpro.com/): overview, features and frequently asked questions
+- [Support](https://pinloadpro.com/support.html): contact form and answers to common questions
+- [Privacy policy](https://pinloadpro.com/privacy-policy.html): what data is collected, why, and how to exercise your rights
+- [Terms and conditions](https://pinloadpro.com/terms-and-conditions.html)
+- [Delete your account](https://pinloadpro.com/delete-account.html): how to delete your account and data
 
 ## Contact
 
